@@ -1,0 +1,64 @@
+html {
+    box-sizing: border-box;
+    height: 100%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    font-family: 'Dosis', sans-serif;
+    background: linear-gradient(320deg, #eb92be, #ffef78, #63c9b4);
+}
+
+.wrapper {
+    flex-basis: 400px;
+    height: 540px;
+    padding: 20px 35px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.30);
+    border: 1px solid rgba(255, 255, 255, 0.34);
+    box-shadow: 0 4px 30px rgba(35, 35, 35, 0.1);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    color: #232323;
+}
+
+.screen {
+    width: 100%;
+    padding: 20px;
+    font-size: 35px;
+    text-align: right;
+    overflow: auto;
+    color: #232323;
+    border-radius: 16px;
+    background: rgba(225, 255, 255, 0.75);
+    border: 1px solid rgba(225, 255, 255, 0.01);
+    box-shadow: 0 4px 30px rgba(35, 35, 35, 0.1);
+    backdrop-filter: blur(5.5px);
+    -webkit-backdrop-filter: blur(5.5px);
+}
+
+.calc-button-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 5% 0;
+}
+
+.calc-button {
+    flex-basis: 20%;
+    height: 65px;
+    font-size: 24px;
+    font-family: inherit;
+    color: #232323;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.75);
